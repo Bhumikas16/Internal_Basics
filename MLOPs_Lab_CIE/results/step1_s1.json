@@ -1,0 +1,22 @@
+{
+    "experiment_name": "vetpulse-recovery-days",
+    "models": [
+        {
+            "name": "SVR",
+            "mae": 3.6974279508897965,
+            "rmse": 4.543427274097888,
+            "r2": -0.3452962437192988,
+            "mape": 30.84129046360119
+        },
+        {
+            "name": "GradientBoosting",
+            "mae": 2.445226626319664,
+            "rmse": 2.7457098602953773,
+            "r2": 0.508684964646118,
+            "mape": 20.333924329098423
+        }
+    ],
+    "best_model": "GradientBoosting",
+    "best_metric_name": "mae",
+    "best_metric_value": 2.445226626319664
+}

@@ -1,0 +1,13 @@
+{
+ "health_endpoint": "/status",
+ "predict_endpoint": "/score",
+ "port": 8000,
+ "health_response": {"status": "healthy", "model_loaded": true},
+ "test_input": {
+   "animal_weight_kg": 45.6,
+   "condition_severity": 3,
+   "treatment_type_index": 2,
+   "animal_age_years": 8.8
+ },
+ "prediction":12.351976707102944
+}
